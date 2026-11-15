@@ -1,1512 +1,256 @@
-<!DOCTYPE html>
-<html lang="en" class="no-js">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
-    <title>Yassine TEIMi - Personal website</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <meta name="description" content="Yassine TEIMI - Personal Website" />
-    <meta name="keywords" content="vcard, resposnive, retina, resume, jquery, css3, bootstrap, Material CV, portfolio" />
-    <meta name="author" content="yassineteimi" />
-    <link rel="shortcut icon" href="favicon.ico">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yassine Teimi, Solutions Architect</title>
+<meta name="description" content="Solutions architect in Paris. GPU platforms underneath, AI agents on top. Public PoCs with measured numbers, client work for banks and regulated companies.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#121212">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yassine Teimi, Solutions Architect">
+<meta property="og:description" content="GPU platforms underneath, AI agents on top. Public PoCs with measured numbers.">
+<meta property="og:image" content="https://yassineteimi.github.io/myresume/assets/img/og-portrait.jpg">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to selected work</a>
 
-    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
-    <link rel="stylesheet" href="css/animate.css" type="text/css">
-    <link rel="stylesheet" href="css/animations.css" type="text/css">
-    <link rel="stylesheet" href="css/owl.carousel.css" type="text/css">
-    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
-    <link rel="stylesheet" href="css/main.css" type="text/css">
-    <script src="js/modernizr.custom.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-  </head>
+<header class="top" id="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Sections">
+      <a class="nav-name" href="#top" translate="no">Yassine Teimi</a>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
 
-  <body>
-    <!-- Loading animation -->
-    <div class="preloader">
-      <div class="preloader-animation">
-        <div class="preloader-spinner">
-        </div>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="sr-only">Yassine Teimi, solutions architect. GPU platforms underneath, AI agents on top.</h1>
+
+      <div class="side side-l enter">
+        <p class="side-title" aria-hidden="true">GPU <em>platforms</em></p>
+        <p class="side-text"><span class="layer">Underneath.</span> Kubernetes and GPU infrastructure, from hardware handover to Day 2 operations.</p>
       </div>
-    </div>
-    <!-- /Loading animation -->
 
-    <div id="page" class="page one-page-style">
-      <!-- Header -->
-      <header id="site_header" class="header mobile-menu-hide">
-        <div class="header-content clearfix">
-          <div class="my-photo">
-            <img src="images/photo.jfif" alt="Personal image">
-          </div>
-
-          <div class="site-title-block">
-            <div class="site-title">Yassine TEIMI</div>
-          </div>
-
-          <!-- Navigation -->
-          <div class="site-nav">
-            <!-- Main menu -->
-            <ul id="nav" class="site-main-menu">
-              <li>
-                <a class="pt-trigger" href="#home">Home</a><!-- href value = data-id without # of .pt-page. -->
-              </li>
-              <li>
-                <a class="pt-trigger" href="#about-me">About Me</a>
-              </li>
-              <li>
-                <a class="pt-trigger" href="#resume">Resume</a>
-              </li>
-              <li>
-                <a class="pt-trigger" href="#portfolio">Portfolio</a>
-              </li>
-            </ul>
-            <!-- /Main menu -->
-          </div>
-          <!-- Navigation -->
-
-          <!-- Social Links -->
-          <div class="social-links">
-            <a href="https://www.linkedin.com/in/yassine-teimi/" target="_blank"><i class="fab fa-linkedin"></i></a>
-          </div>
-          <!-- / Social Links -->
-
-          <!-- Copyrights -->
-          <div class="copyrights">© 2024 All rights reserved.</div>
-          <!-- / Copyrights -->
+      <figure class="face" id="face">
+        <div class="face-art">
+          <img class="face-img" fetchpriority="high" src="assets/img/portrait.webp" width="512" height="512" alt="Portrait of Yassine Teimi. On screen, the left half is redrawn as green line art.">
+          <canvas class="face-canvas" width="1024" height="1024" aria-hidden="true"></canvas>
         </div>
-      </header>
-      <!-- /Header -->
+        <figcaption class="hud">
+          <span class="hud-item h1"><b>351&nbsp;GB/s</b> NVLink all-reduce, 2x&nbsp;H200</span>
+          <span class="hud-item h2"><b>20% faster</b> GPU fault recovery</span>
+          <span class="hud-item h3"><b>&lt;&nbsp;1&nbsp;min</b> GPU fault to on-call</span>
+        </figcaption>
+      </figure>
 
-      <!-- Mobile Header -->
-      <div class="mobile-header mobile-visible"> 
-        <div class="mobile-logo-container">
-          <div class="mobile-header-image">
-            <a href="#">
-                <img src="images/kerge_start_page_1.jpg" alt="image">
+      <div class="side side-r enter d1">
+        <p class="side-title" aria-hidden="true">AI <em>agents</em></p>
+        <p class="side-text"><span class="layer">On top.</span> Agents and MCP for banks and regulated companies. Identity, access and tracing come first.</p>
+      </div>
+    </section>
+
+    <div class="intro enter d2">
+      <p class="bio">Solutions architect at IBM in Paris. Since 2013 I’ve taken platforms from the first workshop to production, mostly for banks and regulated companies. Now it’s the same job, one layer down and one layer up.</p>
+      <p class="status"><span class="pair"><span class="k">now</span> NVIDIA NCA-AIIO, exam 28&nbsp;Nov</span> <span class="pair"><span class="k">next</span> Claude Certified Architect, Dec</span></p>
+    </div>
+  </div>
+</header>
+
+<main class="paper">
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="work-title">Selected work</h2>
+        <p class="lede">Built in public. Each write-up has the decisions, the numbers and what didn’t work.</p>
+      </div>
+
+      <ol class="rows">
+        <li class="row">
+          <span class="n">01</span>
+          <div class="body">
+            <h3 class="t"><a class="row-link" href="https://yassineteimi.github.io/ncp-partner-onboarding/"><span class="tt">NCP partner onboarding</span></a></h3>
+            <p class="d">A fictional EU GPU cloud, taken from hardware handover to first workloads. Two sites on two providers, run from one Git repo, with automated fault recovery.</p>
+            <a class="watch" href="https://yassineteimi.github.io/ncp-partner-onboarding/#watch">
+              <img src="assets/img/ncp-video-poster.webp" width="640" height="360" alt="" loading="lazy" decoding="async">
+              <span>Watch the video</span>
             </a>
           </div>
-          <div class="mobile-site-title"><a href="#">Yassine TEIMI</a></div>
-        </div>
-
-        <a class="menu-toggle mobile-visible">
-          <i class="fa fa-bars"></i>
-        </a>
-      </div>
-      <!-- /Mobile Header -->
-
-      <!-- Arrows Nav -->
-      <div class="lmpixels-scroll-to-top"><i class="lnr lnr-chevron-up"></i></div>
-      <!-- /Arrows Nav -->
-
-      <!-- Main Content -->
-      <div id="main" class="site-main">
-        <!-- Page changer wrapper -->
-        <div class="pt-wrapper">
-          <!-- Subpages -->
-          <div id="subpages" class="subpages">
-
-            <!-- Home Subpage -->
-            <section id="home" class="pt-page pt-page-home start-page">
-              <div class="section-inner vcentered">
-                <div class="mask"></div>
-                <div class="row">
-                  <div class="col-sm-12 col-md-12 col-lg-12">
-                    <div class="title-block">
-                      <h2>Yassine TEIMI</h2>
-                      <div class="owl-carousel text-rotation">                                    
-                        <div class="item">
-                          <div class="sp-subtitle">Senior Solutions Architect - Cloud, DevOps & Security</div>
-                        </div>
-                        
-                        <div class="item">
-                          <div class="sp-subtitle">Kubernetes and Openshift expert</div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of Home Subpage -->
-
-            <!-- About Me Subpage -->
-            <section class="pt-page" id="about-me">
-              <div class="section-inner custom-page-content">
-                <div class="section-title-block second-style">
-                  <h2 class="section-title">About Me</h2>
-                  <h5 class="section-description">Thinker, Creative Doer</h5>
-                </div>
-
-                <div class="section-content">
-                  <div class="row bs-30">
-                    <div class="col-xs-6 col-sm-6">
-                      <h3>I am a Senior Solutions Architect @ IBM</h3>
-                      <p>Senior Solution Architect specializing in cloud-native technologies with extensive experience in DevOps, CI/CD pipeline automation, and developer tooling across major cloud platforms. Proven expertise in guiding global system integrators and partners in accelerating their digital transformation journey by leveraging cloud-native architectures, containerization, and automation frameworks.</p>
-                      <p>Passionate about developer enablement and improving software development lifecycle efficiencies through modern tools, frameworks, and best practices.</p>  
-                    </div>
-                    <div class="col-xs-6 col-sm-6">
-                      <ul class="info-list">
-                        <li><span class="title">Residence</span><span class="value">France</span></li>
-                        <li><span class="title">Address</span><span class="value">Paris , 94</span></li>
-                        <li><span class="title">e-mail</span><span class="value"><a href="mailto:email@example.com">yteimi@gmail.com</a></span></li>
-                        <!--li><span class="title">Phone</span><span class="value">+0123 123 456 789</span></li-->
-                        <!--li><span class="title">Skype</span><span class="value">alex.smith</span></li>
-                        <li><span class="title">Freelance</span><span class="value available">Available</span></li-->
-                      </ul>
-                    </div>
-                  </div>
-
-                  <!-- Services Block -->    
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <div class="col-inner">
-                        <div class="block-title">
-                            <h3>What I Do</h3>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-6">
-                      <div class="col-inner">
-                        <div class="info-list-w-icon">
-                          <!-- Service Item 1 -->
-                          <div class="info-block-w-icon">
-                            <div class="ci-icon">
-                              <i class="lnr lnr-store"></i>
-                            </div>
-                            <div class="ci-text">
-                              <h4>Architecture</h4>
-                              <p>Conferred with project managers and other stakeholders to fully understand the business problem specifications and plan optimal solution design and development approaches.</p>
-                              <p>Strong experience with containerized apps Replatforming/Re-architecting on k8s/Openshift in hybrid cloud environements</p>
-                              <p>Hands-on experience with Kubernetes, Openshift, Istio, Helm and Terraform.</p>
-                            </div>
-                          </div>
-                          <!-- /Service Item 1 -->
-
-                          <!-- Service Item 2 -->
-                          <div class="info-block-w-icon">
-                            <div class="ci-icon">
-                              <i class="lnr lnr-laptop-phone"></i>
-                            </div>
-                            <div class="ci-text">
-                              <h4>Solution Design - presales</h4>
-                              <p>I Communicate with clients to understand system requirements, in order to design and deliver mission-critical software solutions that resolves a business problem.</p>
-                            </div>
-                          </div>
-                          <!-- Service Item 2 -->
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-6">
-                      <div class="col-inner">
-                        <div class="info-list-w-icon">
-                          <!-- Service Item 3 -->
-                          <div class="info-block-w-icon">
-                            <div class="ci-icon">
-                              <i class="lnr lnr-pencil"></i>
-                            </div>
-                            <div class="ci-text">
-                              <h4>Instructor/Teacher</h4>
-                              <p>Developed guides and course materials to reinforce lecture information and help students learn.</p>
-                              <p>Coordinated and facilitated Odoo and sotfware trainings, as well as Openshift training, encouraging group participation and ownership.</p>
-                            </div>
-                          </div>
-                          <!-- Service Item 3 -->
-
-                          <!-- Service Item 4 -->
-                          <div class="info-block-w-icon">
-                            <div class="ci-icon">
-                              <i class="lnr lnr-flag"></i>
-                            </div>
-                            <div class="ci-text">
-                              <h4>Methodologies</h4>
-                              <p>Leveraged Agile methodologies to move development lifecycle rapidly through initial prototyping to enterprise-quality testing and final implementation.</p>
-                              <p>I also use TSD (Team Solution Design) methodology to confidently build a solid foundation for presales projects, to tacle uncertainties.</p>
-                              <p>I use Architectural thinking approach, to design and document architectural decisions, and describe the solutions with different perspectives, in order to be understood by different stakeholders.</p>
-                            </div>
-                          </div>
-                          <!-- Service Item 4 -->
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <!-- /Services Block -->
-
-                  <!-- Testimonials Block >
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <div class="col-inner ts-25 bs-50">
-                        <!-- Testimonials Block Title
-                        <div class="block-title">
-                            <h3>Testimonials<span></span></h3>
-                        </div>
-                        <!-- /Testimonials Block Title 
-
-                        <!-- Testimonials Carousel Block
-                        <div class="testimonials owl-carousel">
-                          <!-- Testimonial 1
-                          <div class="testimonial-item">
-
-                            <!-- Testimonial Content
-                            <div class="testimonial-content">
-                              <div class="testimonial-text">
-                                <p>Nam tempor commodo mi id sodales. Aenean sit amet nibh nec sapien consequat porta a sit amet diam.</p>
-                              </div>
-                            </div>            
-                            <!-- /Testimonial Content -->
-
-                            <!-- Testimonial Author -->
-                            <!--div class="testimonial-credits">
-                              <!Picture
-                              <div class="testimonial-picture">
-                                <img src="images/testimonials/testimonial-2.jpg" alt="Gary Johnson"/>
-                              </div>              
-                              <!-- /Picture
-                              <!-- Testimonial author information
-                              <div class="testimonial-author-info">
-                                <p class="testimonial-author">Gary Johnson</p>
-                                <p class="testimonial-firm">Locost Accessories</p>
-                              </div>
-                            </div>
-                            <!-- /Testimonial author information
-
-                          </div>
-                          <!-- End of Testimonial 1
-
-                          <!-- Testimonial 2
-                          <div class="testimonial-item">
-
-                            <!-- Testimonial Content
-                            <div class="testimonial-content">
-                              <div class="testimonial-text">
-                                <p>Donec eu est vel metus consequat volutpat. Nunc aliquet euismod mauris, a feugiat urna ullamcorper non.</p>
-                              </div>
-                            </div>            
-                            <!-- /Testimonial Content
-
-                            <!-- Testimonial Author
-                            <div class="testimonial-credits">
-                              <!-- Picture
-                              <div class="testimonial-picture">
-                                <img src="images/testimonials/testimonial-1.jpg" alt="Daniel Pringle"/>
-                              </div>              
-                              <!-- /Picture
-                              <!-- Testimonial author information
-                              <div class="testimonial-author-info">
-                                <p class="testimonial-author">Daniel Pringle</p>
-                                <p class="testimonial-firm">Rolling Thunder</p>
-                              </div>
-                            </div>
-                            <!-- /Testimonial author information
-                          </div>
-                          <!-- End of Testimonial 2
-
-                          <!-- Testimonial 3
-                          <div class="testimonial-item">
-
-                            <!-- Testimonial Content
-                            <div class="testimonial-content">
-                              <div class="testimonial-text">
-                                <p>Etiam pretium ipsum quis justo dictum accumsan. Phasellus egestas odio a velit scelerisque, imperdiet elementum lorem aliquet.</p>
-                              </div>
-                            </div>            
-                            <!-- /Testimonial Content
-
-                            <!-- Testimonial Author
-                            <div class="testimonial-credits">
-                              <!-- Picture
-                              <div class="testimonial-picture">
-                                <img src="images/testimonials/testimonial-3.jpg" alt="Billy Adams"/>
-                              </div>              
-                              <!-- /Picture
-                              <!-- Testimonial author information
-                              <div class="testimonial-author-info">
-                                <p class="testimonial-author">Billy Adams</p>
-                                <p class="testimonial-firm">Sagebrush</p>
-                              </div>
-                            </div>
-                            <!-- /Testimonial author information 
-                          </div>
-                          <!-- End of Testimonial 3
-                        </div>
-                        <!-- /Testimonials Carousel Block
-                      </div>
-                    </div>
-                  </div>
-                </Testimonials Block -->
-
-                  <!-- Clients Block -->
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <div class="col-inner">
-                        <!-- Clients Block Title -->
-                        <div class="block-title">
-                          <h3>My Clients<span></span></h3>
-                        </div>
-                        <!-- /Clients Block Title -->
-
-                        <!-- Clients Carousel Block -->
-                        <div class="clients owl-carousel">
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/credit-agricole.jpg" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/orange.png" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/ugc.jpg" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/suez.jpg" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/rouiba.jpg" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/wu.jpg" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/castel.jpg" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/cdv.jpg" alt="Logo">
-                            </a>
-                          </div>
-                          <div class="client-block">
-                            <a href="#" target="_blank" title="Logo">
-                              <img src="images/clients/credit-mutuel.jpg" alt="Logo">
-                            </a>
-                          </div> 
-                        </div>
-                        <!-- /Clients Carousel Block -->
-                      </div>
-                    </div>
-                  </div>
-                  <!-- /Clients Block -->
-
-                  <!-- Fun Facts Block -->
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <!-- Fun Facts Block Title -->
-                      <div class="block-title">
-                        <h3>Fun Facts</h3>
-                      </div>
-                      <!-- /Fun Facts Block Title -->
-                    </div>
-
-                    <!-- Fun Fact 1 -->
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block">
-                          <i class="lnr lnr-smile"></i>
-                          <h4>Polyglot</h4>
-                          <span class="lm-info-block-value">4</span>
-                          <span class="lm-info-block-text">Languages</span>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- /Fun Fact 1 -->
-
-                    <!-- Fun Fact 2 -->
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block gray-bg">
-                          <i class="lnr lnr-clock"></i>
-                          <h4>When I really need Coffee</h4>
-                          <span class="lm-info-block-value">+9,582</span>
-                          <span class="lm-info-block-text">Working Hours</span>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- /Fun Fact 2 -->
-
-                    <!-- Fun Fact 3 -->
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block">
-                          <i class="lnr lnr-checkmark-circle"></i>
-                          <h4>Projects location</h4>
-                          <span class="lm-info-block-value">7</span>
-                          <span class="lm-info-block-text">Countries</span>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- /Fun Fact 3 -->
-
-                    <!-- Fun Fact 4 -->
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block gray-bg">
-                          <i class="lnr lnr-coffee-cup"></i>
-                          <h4>Coffee fan</h4>
-                          <span class="lm-info-block-value">100%</span>
-                          <span class="lm-info-block-text">Arabica</span>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- /Fun Fact 4 -->
-                  </div>
-                  <!-- /Fun Facts -->
-                </div>
-              </div>
-            </section>
-            <!-- About Me Subpage -->
-
-            <!-- Resume Subpage -->
-            <section class="pt-page" id="resume">
-              <div class="section-inner custom-page-content">
-                <div class="section-title-block second-style">
-                  <h2 class="section-title">Resume</h2>
-                  <h5 class="section-description">11+ Years of Experience</h5>
-                </div>
-
-                <div class="section-content">
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-8">
-                      <div class="col-inner bs-30">
-                        <div class="block-title">
-                            <h3>Education</h3>
-                        </div>
-
-                        <div class="timeline timeline-second-style bs-30 clearfix">
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2013</h5>
-                              <span class="item-company">ESITH Engineering school</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Master II - Information systems applied to logistics and supply chain management</h4>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2011</h5>
-                              <span class="item-company">University degree</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Mathematics applied to computer science and programming</h4>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="block-title">
-                            <h3>Certifications</h3>
-                        </div>
-
-                        <div class="timeline timeline-second-style bs-30 clearfix">
-                           
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2025</h5>
-                              <span class="item-company">HashiCorp</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Vault Associate Certified</h4>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2024</h5>
-                              <span class="item-company">HashiCorp</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Terraform Associate Certified</h4>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2024</h5>
-                              <span class="item-company">Linux Foundation</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">CKS (Certified Kubernetes Security Specialist)</h4>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2024</h5>
-                              <span class="item-company">RedHat</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">RedHat Openshift Administrator</h4>
-                            </div>
-                          </div>
-
-                        
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2023</h5>
-                              <span class="item-company">Linux Foundation</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">CKA (Certified Kubernetes Administrator)</h4>
-                            </div>
-                          </div>
-      
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2022</h5>
-                              <span class="item-company">RedHat</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">RedHat Kubernetes & Openshift Specialist</h4>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2022</h5>
-                              <span class="item-company">IBM</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">IBM MQ Developer essentials</h4>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2021</h5>
-                              <span class="item-company">Amazon Web Services</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">AWS Solutions Architect Associate (SAA-C02)</h4>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2018</h5>
-                              <span class="item-company">Scrum International Institute</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Scrum Product Owner certification</h4>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div class="block-title">
-                            <h3>Experience<span></span></h3>
-                        </div>
-
-
-                        <div class="timeline timeline-second-style clearfix">
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">Jan 2022 - Current</h5>
-                              <span class="item-company">IBM</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Senior Solutions Architect - Presales</h4>
-                              <p>Helping clients experience IBM software technology, to prove that it's the right answer to their business challenges, through MVP delivery in the shortest timeframe possible, using design thinking and agile methodology.</p>
-                              <b>Main responsibilities</b>
-                              <ul class="experience-description">
-                                <li>Lead technical enablement for partners and enterprise clients to accelerate the adoption of developer productivity tools such as GitHub, DevOps pipelines, and CI/CD automation frameworks.</li>
-                                <li>Conduct workshops, architectural design sessions, and proof of concepts (PoCs) to demonstrate the value of modern development practices (e.g., microservices architecture, containerization, and cloud-native tools).</li>
-                                <li>Led the migration of legacy development environments to cloud-native solutions (Kubernetes and Docker), enabling better scalability and developer efficiency.</li>
-	                              <li>Conducted bootcamps and trainings to upskill development teams on modern tools, improving overall code quality and deployment processes.</li>
-                                <li>Collaborated closely with account teams and sales representatives to provide assistance and update my team on client business direction.</li>
-                              </ul>
-                              <b>Highlight projects</b>
-                              <ul class="experience-description">
-                                <li>Replatforming AI software on RedHat Openshift for a major bank in France. (See portfolio section for details)</li>
-                                <li>Instana end-to-end Observability - Homebox (See portfolio section for details)</li>
-                                <li>Instana infra and applications Observability - IRCEM (See portfolio section for details)</li>   
-                                <li>GPUaaS software on RedHat Openshift for Credit Agricole France. (See portfolio section for details)</li>
-                                <li>Instana Infra and applications performance monitoring - CYPATH (See portfolio section for details)</li>
-                                <li>ZDevOps - Streamline mainframe developer experience - Credit Agricole France.</li>
-                              </ul>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2019 - 2021</h5>
-                              <span class="item-company">Davidson Consulting</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Solutions Architect</h4>
-                              <p>In a post-sales context, my mission consists to lead project deployment from proof of concept to deployment in production, in several activity sectors, and different business context/technologies.</p>
-                              <b>Main responsibilities</b>
-                              <ul class="experience-description">
-                                <li>Led cross-functional teams in systems integration projects.</li>
-                                <li>Implemented replacement of siloed software architecture, enhancing productivity and resulting in better client experience.</li>
-                                <li>Verified stability, security and scalability of system architecture.</li>
-                                <li>Designed and conducted hardware and software systems testing.</li>
-                              </ul>
-                              <b>Highlight Projects</b>
-                              <ul class="experience-description">
-                                <li>Self-assistance solutions for Home Telco's services - Orange France (See portfolio section for details)</li>
-                                <li>Ride-sharing service - G7 cab drivers' applications (See portfolio section for details)</li>
-                              </ul>
-
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2018 - 2019</h5>
-                              <span class="item-company">Western Union</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Software Architect</h4>
-                              <p>Global leader in money transfer industry, WU's strategy is to use digital channels as a lever for financial inclusion, with this vision in mind, I took the leadership of WU's digital products deployment in the MEA region. <!--(see portfolio section)--></p>
-                              <b>Main responsibilities</b>
-                              <ul class="experience-description">
-                                <li>Worked closely with systems analysts, engineers and programmers to understand limitations, develop capabilities and resolve software problems.</li>
-                                <li>Leveraged Agile methodologies to move development lifecycle rapidly through initial prototyping to enterprise-quality testing and final implementation.</li>
-                                <li>Analyzed software that was not performing to expectations and recommended techniques for improvements.</li>
-                                <li>Conferred with project managers and other stakeholders to fully understand software design specifications and plan optimal development approaches.</li>
-                                <li>Coordinated system installations, testing and code corrections.</li>
-                              </ul>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2017 - 2018</h5>
-                              <span class="item-company">Castel Wine International</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Software Architect - Infor M3</h4>
-                              <p>Within the group's IT department, my mission as a software architect is to lead subsidiaries' transformation projects, by adopting the infor M3 Cloud solution (see portfolio section)</p>
-                              <b>Main responsibilities</b>
-                              <ul class="experience-description">
-                                <li>Performed troubleshooting of post-release software faults to support live service and installed software patch design.</li>
-                                <li>Devised automation, backup and recovery protocols to preserve and safeguard data.</li>
-                                <li>Updated software upon release of vendor patches to mitigate vulnerabilities.</li>
-                                <li>Established clear system performance standards and wrote specifications.</li>
-                                <li>Monitored equipment function to verify conformance with specifications.</li>
-                              </ul>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2016 - 2017</h5>
-                              <span class="item-company">Smile - OpenSource solutions</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Technical leader/ Engagement manager</h4>
-                              <p>With an open source mindset, as a technical leader, my mission is to drive Odoo developement and deployment projects, my clients had specific business processes, and they need an open source ERP software customized to match exactly their specifications and business needs. (see portfolio section)</p>
-                              <b>Main responsibilities</b>
-                              <ul class="experience-description">
-                                <li>Delegated and prioritized tasks and initiated timeframes for when tasks had to be completed using Scrum methodology.</li>
-                                <li>Trained and coached team of 5 developers and encouraged individuals to share performance recommendations.</li>
-                                <li>Analyzed code and corrected errors to optimize output.</li>
-                                <li>Reviewed project requirements to identify customer expectations and resources needed to meet goals.</li>
-                                <li>Resolved customer issues by establishing workarounds and solutions to debug and create defect fixes.</li>
-                                <li>Programmed applications and tools using object-oriented languages with goals of code abstraction, stability and reuse.</li>
-                                <li>Assessed code during testing stage to determine potential glitches and bugs.</li>
-                              </ul>
-                              <b>Highlight Projects</b>
-                              <ul class="experience-description">
-                                <li>CRM integrated with website and e-commerce application - UGC (France/Belgique) (see potfolio for details)</li>
-                                <li>CRM integrated with website for seemless traveler experience - CercleDesVacances (Paris) (see potfolio for details)</li>
-                                <li>OpenERP refactoring from v4 to v7 - vertical business app for "Association des Pfp" (Paris)</li>
-                              </ul>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2014 - 2016</h5>
-                              <span class="item-company">ASMOS Consulting</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Technical ERP Consultant / Full-stack developer</h4>
-                              <p>I joined this consulting firm with an entrepreneurship mindset, I played two main roles: the first one as a junior consultant in IT, and the second as a full-stack odoo (formerly OpenERP) developer, having both functional and technical skills, I tried to bring value in both the processes and the IT systems, I participated in pre-sales and post-sales phases. (see portfolio section)</p>
-                              <b>Main responsibilities</b>
-                              <ul class="experience-description">
-                                <li>Trained staff and users to work with computer systems and programs.</li>
-                                <li>Prepared and presented technical proposals for clients.</li>
-                                <li>Defined system goals and devised flow charts and diagrams describing logical operational steps.</li>
-                                <li>Managed both back-end and front-end aspects of development process.</li>
-                                <li>Communicated issues, risks and concerns to management and offered solutions and mitigation strategies.</li>
-                                <li>Coordinated system installations, testing and code corrections.</li>
-                              </ul>
-                              <b>Highlight Projects</b>
-                              <ul class="experience-description">
-                                <li>HR process management with Odoo - NCA Rouiba (Alger- Algérie)</li>
-                                <li>Information systems master plan (IT Urbanization) - NCA Rouiba (Alger- Algérie)</li>
-                              </ul>
-                            </div>
-                          </div>
-
-                          <div class="timeline-item clearfix">
-                            <div class="left-part">
-                              <h5 class="item-period">2013 - 2014</h5>
-                              <span class="item-company">Lydec - (Formerly Suez's subsudiary, now Veolia's subsudiary)</span>
-                            </div>
-                            <div class="divider"></div>
-                            <div class="right-part">
-                              <h4 class="item-title">Junior ERP developer</h4>
-                              <p> This was my first professional experience as an ERP junior developer, my role consisted of developing a vendor sourcing web Platform, that will help buyers collect vendors data, analyze and decide if the vendor is viable and will potentially be a good business partner. (see portfolio section)</p>
-                              <b>Main responsibilities</b>
-                              <ul class="experience-description">
-                                <li>Gathered, defined and translated client requirements into product stories and actionable tasks</li>
-                                <li>Troubleshot, tested and remedied issues before software deployment.</li>
-                                <li>Developed user interfaces for new application features using python programming languages and odoo (formerly OpenERP) framework.</li>
-                                <li>Delivered code to meet functional or technical specifications.</li>
-                                <li>Met with stakeholders, SAP teams and internal customers throughout system development lifecycle.</li>
-                              </ul>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-4">
-                      <div class="col-inner">
-
-                        <div class="block-title">
-                          <h3>Skills<span></span></h3>
-                        </div>
-
-                        <div class="skills-info skills-second-style">
-                          <div class="clearfix">
-                            <h4>Cloud Platforms: Azure, AWS, GCP</h4>
-                            <div class="skill-value">80%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-11"></div>
-                          </div>
-                          <!-- /Skill -->
-
-                          <!-- Skill 2 -->
-                          <div class="clearfix">
-                            <h4>Cloud-Native Solutions: Kubernetes, OpenShift, Helm, Docker</h4>
-                            <div class="skill-value">90%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-2"></div>
-                          </div>
-                          <!-- /Skill 2 -->                          
-                          <!-- Skill 4 -->
-                          <div class="clearfix">
-                            <h4>Security & Compliance: Code to cloud security, Istio (Service mesh)</h4>
-                            <div class="skill-value">90%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-4"></div>
-                          </div>
-                          <!-- /Skill 4 -->
-                          <!-- Skill 5 -->
-                          <div class="clearfix">
-                            <h4>CI/CD & Automation: Terraform, Ansible, Kubernetes, Openshift</h4>
-                            <div class="skill-value">90%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-5"></div>
-                          </div>
-                          <!-- /Skill 5 -->
-                          <!-- Skill 12 -->
-                          <div class="clearfix">
-                            <h4>Observability & APM : Instana</h4>
-                            <div class="skill-value">80%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-12"></div>
-                          </div>
-                          <!-- /Skill 12 -->
-                          <!-- Skill 13 -->
-                          <div class="clearfix">
-                            <h4>Technical Leadership: Presales, PoC, Architectural design, partner enablement</h4>
-                            <div class="skill-value">80%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-13"></div>
-                          </div>
-                          <!-- /Skill 13 -->
-                          <!-- Skill 13 -->
-                          <div class="clearfix">
-                            <h4>API Management</h4>
-                            <div class="skill-value">80%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-13"></div>
-                          </div>
-                          <!-- /Skill 13 -->
-                          <!-- Skill 15 -->
-                          <div class="clearfix">
-                            <h4>DevOps & Developer Tools: GitOps, Jenkins, Azure DevOps, GitHub Actions</h4>
-                            <div class="skill-value">80%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-16"></div>
-                          </div>
-                          <!-- /Skill 15 -->
-                          <!-- Skill 10 -->
-                          <div class="clearfix">
-                            <h4>Collaboration & Productivity: GitHub, Azure Repos, Visual Studio Code</h4>
-                            <div class="skill-value">85%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-10"></div>
-                          </div>
-                          <!-- /Skill 10 -->
-                          <!-- Skill 22 -->
-                          <div class="clearfix">
-                            <h4>Programming & Scripting: Python, Bash</h4>
-                            <div class="skill-value">85%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-22"></div>
-                          </div>
-                          <!-- /Skill 22 -->
-                          <!-- Skill 22 -->
-                          <div class="clearfix">
-                            <h4>Linux system administration</h4>
-                            <div class="skill-value">85%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-22"></div>
-                          </div>
-                          <!-- /Skill 22 -->
-                          </div>
-
-                        </div>
-
-                        <div class="block-title ts-10">
-                          <h3>Architecture Skills<span></span></h3>
-                        </div>
-
-                        <div class="skills-info skills-second-style">
-                          <!-- Skill 5 -->
-                          <div class="clearfix">
-                            <h4>Partner enablement</h4>
-                            <div class="skill-value">85%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-5"></div>
-                          </div>
-                          <!-- /Skill 5 -->
-
-                          <!-- Skill 5 -->
-                          <div class="clearfix">
-                            <h4>PoC / MVP Architectural design</h4>
-                            <div class="skill-value">85%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-5"></div>
-                          </div>
-                          <!-- /Skill 5 -->
-
-                          <!-- Skill 6 -->
-                          <div class="clearfix">
-                            <h4>Presales Solutions design</h4>
-                            <div class="skill-value">70%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-6"></div>
-                          </div>
-                          <!-- /Skill 6 -->
-
-                          <!-- Skill 7 -->
-                          <div class="clearfix">
-                            <h4>Scrum Agile methodology</h4>
-                            <div class="skill-value">90%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-7"></div>
-                          </div>
-                          <!-- /Skill 7 -->
-
-                          <!-- Skill 15 -->
-                          <div class="clearfix">
-                            <h4>Microservice architecture</h4>
-                            <div class="skill-value">75%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-15"></div>
-                          </div>
-                          <!-- /Skill 15 -->
-
-                          <!-- Skill 8 -->
-                          <div class="clearfix">
-                            <h4>Service mesh architecture</h4>
-                            <div class="skill-value">75%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-8"></div>
-                          </div>
-                          <!-- /Skill 8 -->
-
-                          <!-- Skill 9 -->
-                          <div class="clearfix">
-                            <h4>Software architecture</h4>
-                            <div class="skill-value">85%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-9"></div>
-                          </div>
-                          <!-- /Skill 19 -->
-                          <div class="clearfix">
-                            <h4>System design</h4>
-                            <div class="skill-value">85%</div>
-                          </div>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-19"></div>
-                          </div>
-                          <!-- /Skill 19 -->
-                          
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <div class="col-inner ts-30">
-                        <a href="#" target="_blank" class="btn btn-primary" download>Download CV</a>
-                        <button onclick="toPDF()" class="btn btn-primary">Download CV</button>
-                      </div>
-                    </div>
-                  </div> -->
-
-                </div>
-              </div>
-            </section>
-            <!-- End of Resume Subpage -->
-
-
-            <!-- Portfolio Subpage -->
-            <section class="pt-page" id="portfolio">
-              <div class="section-inner custom-page-content">
-                <div class="section-title-block second-style">
-                  <h2 class="section-title">Portfolio</h2>
-                  <h5 class="section-description">Some of my projects by company</h5>
-                </div>
-          
-                <div class="section-content">
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <!-- Portfolio Content -->
-                      <div class="portfolio-content">
-
-                        <ul class="portfolio-filters">
-                          <li class="active">
-                            <a class="filter btn btn-sm btn-link" data-group="category_all">All</a>
-                          </li>
-                          <li>
-                            <a class="filter btn btn-sm btn-link" data-group="category_ibm">IBM</a>
-                          </li>
-                          <li>
-                            <a class="filter btn btn-sm btn-link" data-group="category_davidson">Davidson Consulting</a>
-                          </li>
-                          <!-- <li>
-                            <a class="filter btn btn-sm btn-link" data-group="category_wu">Western Union</a>
-                          </li> -->
-                          <li>
-                            <a class="filter btn btn-sm btn-link" data-group="category_smile">Smile Open source</a>
-                          </li>
-                        </ul>
-
-                        <!-- Portfolio Grid -->
-                        <div class="portfolio-grid four-columns">
-                         <!-- Portfolio Project 1 -->
-                         <figure class="item standard" data-groups='["category_all", "category_ibm"]'>
-                          <div class="portfolio-item-img">
-                            <img src="images/portfolio/ibm_logo.png" alt="IBM" title="" />
-                            <a href="portfolio-ibm-homebox.html" class="ajax-page-load"></a>
-                          </div>
-
-                          <i class="far fa-file-alt"></i>
-                          <h4 class="name">Instana end-to-end Observability</h4>
-                          <span class="category">HomeBox</span>
-                        </figure>
-                        <!-- /Portfolio Project 1 -->
-                        <!-- Portfolio Project 2 -->
-                          <figure class="item standard" data-groups='["category_all", "category_ibm"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/ibm_logo.png" alt="IBM" title="" />
-                              <a href="portfolio-ibm-ircem.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">Instana infra and applications Observability</h4>
-                            <span class="category">IRCEM (HealthCare company)</span>
-                          </figure>
-                        <!-- /Portfolio Project 2 -->
-                        <!-- Portfolio Project 3 -->
-                          <figure class="item standard" data-groups='["category_all", "category_ibm"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/ibm_logo.png" alt="IBM" title="" />
-                              <a href="portfolio-ibm-cypath.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">Instana Infra and applications performance monitoring</h4>
-                            <span class="category">CYPATH (HealthCare Company)</span>
-                          </figure>
-                        <!-- /Portfolio Project 3 -->                                              
-                        <!-- Portfolio Project 1 -->
-                          <figure class="item standard" data-groups='["category_all", "category_ibm"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/ibm_logo.png" alt="IBM" title="" />
-                              <a href="portfolio-ibm-aidc.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">AI Software Replatforming on Openshift</h4>
-                            <span class="category">IBM client (confidential)</span>
-                          </figure>
-                          <!-- /Portfolio Project 1 -->                         
-
-                          <!-- Portfolio Project 2 -->
-                          <figure class="item standard" data-groups='["category_all", "category_ibm"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/ibm_logo.png" alt="IBM" title="" />
-                              <a href="portfolio-ibm-gpuaas.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">GPUaaS software on RedHat Openshift</h4>
-                            <span class="category">Crédit Agricole</span>
-                          </figure>
-                          <!-- /Portfolio Project 2 -->
-
-                          <!-- Portfolio Project 1 -->
-                          <figure class="item standard" data-groups='["category_all", "category_ibm"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/ibm_logo.png" alt="IBM" title="" />
-                              <a href="portfolio-ibm-zdevops.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">ZDevOps - Streamline mainframe developer experience</h4>
-                            <span class="category">Crédit Agricole (Bank)</span>
-                          </figure>
-                          <!-- /Portfolio Project 1 -->
-
-                          <!-- Portfolio Project 3 -->
-                          <figure class="item standard" data-groups='["category_all", "category_davidson"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/dav.jpg" alt="Davidson" title="" />
-                              <a href="portfolio-dav-schneider.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">Cloud-Native Search Engine on Kubernetes</h4>
-                            <span class="category">Schneider Electric</span>
-                          </figure>
-                          <!-- Portfolio Project 3 -->
-
-                          <!-- Portfolio Project 3 -->
-                          <figure class="item standard" data-groups='["category_all", "category_davidson"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/dav.jpg" alt="Davidson" title="" />
-                              <a href="portfolio-dav-orange.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">Self-assistance solutions for Home Telco's services</h4>
-                            <span class="category">Orange France</span>
-                          </figure>
-                          <!-- Portfolio Project 3 -->
-
-                          <!-- Portfolio Project 4 -->
-                          <figure class="item standard" data-groups='["category_all", "category_davidson"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/dav.jpg" alt="Davidson" title="" />
-                              <a href="portfolio-dav-g7.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">Ride-sharing service - G7 cab drivers' applications</h4>
-                            <span class="category">G7 Taxis</span>
-                          </figure>
-                          <!-- Portfolio Project 4 -->
-
-                          <!-- Portfolio Project 5 -->
-                          <figure class="item standard" data-groups='["category_all", "category_smile"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/smile.jpg" alt="Smile" title="" />
-                              <a href="portfolio-smile-ugc.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">CRM integrated with website and e-commerce application</h4>
-                            <span class="category">UGC Cinemas</span>
-                          </figure>
-                          <!-- /Portfolio Project 5 -->
-
-                          <!-- Portfolio Project 6 -->
-                          <figure class="item standard" data-groups='["category_all", "category_smile"]'>
-                            <div class="portfolio-item-img">
-                              <img src="images/portfolio/smile.jpg" alt="Smile" title="" />
-                              <a href="portfolio-smile-cdv.html" class="ajax-page-load"></a>
-                            </div>
-
-                            <i class="far fa-file-alt"></i>
-                            <h4 class="name">CRM integrated with website for seemless traveler experience</h4>
-                            <span class="category">CercleDesVoyages</span>
-                          </figure>
-                          <!-- /Portfolio Project 6 -->
-
-                        </div>
-                      </div>
-                      <!-- /Portfolio Content -->
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- /Portfolio Subpage -->
-
-            <!-- Blog Subpage -->
-            <!-- <section class="pt-page" id="blog">
-              <div class="section-inner custom-page-content">
-                <div class="section-title-block second-style">
-                  <h2 class="section-title">Blog</h2>
-                  <h5 class="section-description">My Diary</h5>
-                </div>
-
-                <div class="section-content">
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <div class="blog-masonry two-columns clearfix">
-                        
-                        <!-- Blog Post 1 >
-                        <div class="item post-1">
-                          <div class="blog-card">
-                            <div class="media-block">
-                              <div class="category">
-                                <a href="#" title="View all posts in UI">UI</a>
-                              </div>
-                              <a href="blog-post-1.html">
-                                <img src="images/blog/blog_post_6.jpg" class="size-blog-masonry-image-two-c" alt="Best Practices for Animated Progress Indicators" title="" />
-                                <div class="mask"></div>
-                              </a>
-                            </div>
-                            <div class="post-info">
-                              <div class="post-date">06 Apr 2018</div>
-                              <a href="blog-post-1.html">
-                                <h4 class="blog-item-title">Best Practices for Animated Progress Indicators</h4>
-                              </a>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- End of Blog Post 1>
-
-                        <!-- Blog Post 2 >
-                        <div class="item post-2">
-                          <div class="blog-card">
-                            <div class="media-block">
-                              <div class="category">
-                                <a href="#" title="View all posts in E-Commerce">E-Commerce</a>
-                              </div>
-                              <a href="blog-post-1.html">
-                                <img src="images/blog/blog_post_5.jpg" class="size-blog-masonry-image-two-c " alt="Designing the Perfect Feature Comparison Table" title="" />
-                                <div class="mask"></div>
-                              </a>
-                            </div>
-                            <div class="post-info">
-                              <div class="post-date">06 Apr 2018</div>
-                              <a href="blog-post-1.html">
-                                <h4 class="blog-item-title">Designing the Perfect Feature Comparison Table</h4>
-                              </a>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- End of Blog Post 2 >
-
-                        <!-- Blog Post 3 >
-                        <div class="item post-3">
-                          <div class="blog-card">
-                            <div class="media-block">
-                              <div class="category">
-                                <a href="#" title="View all posts in E-Commerce">E-Commerce</a>
-                              </div>
-                              <a href="blog-post-1.html">
-                                <img src="images/blog/blog_post_4.jpg" class="size-blog-masonry-image-two-c" alt="An Overview of E-Commerce Platforms" title=""/>
-                                <div class="mask"></div>
-                              </a>
-                            </div>
-                            <div class="post-info">
-                              <div class="post-date">06 Apr 2018</div>
-                              <a href="blog-post-1.html">
-                                <h4 class="blog-item-title">An Overview of E-Commerce Platforms</h4>
-                              </a>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- End of Blog Post 3 >
-
-                        <!-- Blog Post 4 >
-                        <div class="item post-4">
-                          <div class="blog-card">
-                            <div class="media-block">
-                              <div class="category">
-                                <a href="#" title="View all posts in Design">Design</a>
-                              </div>
-                              <a href="blog-post-1.html">
-                                <img src="images/blog/blog_post_3.jpg" class="size-blog-masonry-image-two-c" alt="Why I Switched to Sketch For UI Design" title="" />
-                                <div class="mask"></div>
-                                </a>
-                            </div>
-                            <div class="post-info">
-                              <div class="post-date">06 Apr 2018</div>
-                              <a href="blog-post-1.html">
-                                <h4 class="blog-item-title">Why I Switched to Sketch For UI Design</h4>
-                              </a>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- End of Blog Post 4 -->
-                        
-                        <!-- Blog Post 5 >
-                        <div class="item post-5">
-                          <div class="blog-card">
-                            <div class="media-block">
-                              <div class="category">
-                                <a href="#" title="View all posts in UI">UI</a>
-                              </div>
-                              <a href="blog-post-1.html">
-                                <img src="images/blog/blog_post_2.jpg" class="size-blog-masonry-image-two-c" alt="Creative and Innovative Navigation Designs" title="" />
-                                <div class="mask"></div>
-                              </a>
-                            </div>
-                            <div class="post-info">
-                                <div class="post-date">06 Apr 2018</div>
-                                <a href="blog-post-1.html">
-                                  <h4 class="blog-item-title">Creative and Innovative Navigation Designs</h4>
-                                </a>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- End of Blog Post 5 -->
-                        
-                        <!-- Blog Post 6 >
-                        <div class="item post-6">
-                          <div class="blog-card">
-                            <div class="media-block">
-                              <div class="category">
-                                <a href="#" title="View all posts in Design">Design</a>
-                              </div>
-                              <a href="blog-post-1.html">
-                                <img src="images/blog/blog_post_1.jpg" class="size-blog-masonry-image-two-c" alt="6 Easy Steps to Better Icon Design" title="" />
-                                <div class="mask"></div>
-                              </a>
-                            </div>
-                            <div class="post-info">
-                              <div class="post-date">06 Apr 2018</div>
-                              <a href="blog-post-1.html"><h4 class="blog-item-title">6 Easy Steps to Better Icon Design</h4></a>
-                            </div>
-                          </div>
-                        </div>
-                        <!-- End of Blog Post 6 >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section> -->
-            <!-- /Blog Subpage -->
-
-            <!-- Contact Subpage -->
-            <!-- <section class="pt-page" id="contact">
-              <div class="section-inner custom-page-content">
-                <div class="section-title-block second-style">
-                  <h2 class="section-title">Contact</h2>
-                  <h5 class="section-description">Get in Touch</h5>
-                </div>
-
-                <div class="section-content">
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-12">
-                      <div id="map" class="map"></div>
-                    </div>
-                  </div>
-
-                  <div class="row">
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block gray-default">
-                          <i class="lnr lnr-phone-handset"></i>
-                          <h4>415-832-2000</h4>
-                          <span class="lm-info-block-value"></span>
-                          <span class="lm-info-block-text"></span>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block gray-default">
-                          <i class="lnr lnr-map-marker"></i>
-                          <h4>San Francisco</h4>
-                          <span class="lm-info-block-value"></span>
-                          <span class="lm-info-block-text"></span>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block gray-default">
-                          <i class="lnr lnr-envelope"></i>
-                          <h4>alex@example.com</h4>
-                          <span class="lm-info-block-value"></span>
-                          <span class="lm-info-block-text"></span>
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-xs-12 col-sm-3">
-                      <div class="col-inner bs-30">
-                        <div class="lm-info-block gray-default">
-                          <i class="lnr lnr-checkmark-circle"></i>
-                          <h4>Freelance Available</h4>
-                          <span class="lm-info-block-value"></span>
-                          <span class="lm-info-block-text"></span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="row">
-                    <div class=" col-xs-12 col-sm-8 offset-sm-1 offset-sm-2">
-                      <div class="col-inner ts-20">
-                        <div class="block-title">
-                          <h3>How Can I Help You?</h3>
-                        </div>
-
-                        <form id="contact_form" class="contact-form" action="contact_form/contact_form.php" method="post">
-
-                          <div class="messages"></div>
-
-                          <div class="controls two-columns">
-                            <div class="fields clearfix">
-                              <div class="left-column">
-                                <div class="form-group form-group-with-icon">
-                                  <input id="form_name" type="text" name="name" class="form-control" placeholder="Full Name" required="required" data-error="Name is required.">
-                                  <div class="form-control-border"></div>
-                                  <div class="help-block with-errors"></div>
-                                </div>
-
-                                <div class="form-group form-group-with-icon">
-                                  <input id="form_email" type="email" name="email" class="form-control" placeholder="Email Address" required="required" data-error="Valid email is required.">
-                                  <div class="form-control-border"></div>
-                                  <div class="help-block with-errors"></div>
-                                </div>
-
-                                <div class="form-group form-group-with-icon">
-                                  <input id="form_subject" type="text" name="subject" class="form-control" placeholder="Subject" required="required" data-error="Subject is required.">
-                                  <div class="form-control-border"></div>
-                                  <div class="help-block with-errors"></div>
-                                </div>
-                              </div>
-                              <div class="right-column">
-                                <div class="form-group form-group-with-icon">
-                                  <textarea id="form_message" name="message" class="form-control" placeholder="Message" rows="7" required="required" data-error="Please, leave me a message."></textarea>
-                                  <div class="form-control-border"></div>
-                                  <div class="help-block with-errors"></div>
-                                </div>
-                              </div>
-                            </div>
-
-                            <div class="g-recaptcha" data-sitekey="6LdqmCAUAAAAAMMNEZvn6g4W5e0or2sZmAVpxVqI"></div>
-        
-                            <input type="submit" class="button btn-send" value="Send message">
-                          </div>
-                        </form>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section> -->
-            <!-- End Contact Subpage -->
-
+          <span class="g">AI infrastructure</span>
+          <span class="m">20%<small>faster fault recovery</small></span>
+        </li>
+        <li class="row">
+          <span class="n">02</span>
+          <div class="body">
+            <h3 class="t"><a class="row-link" href="https://yassineteimi.github.io/nvidia-gpu-fleet-poc/"><span class="tt">GPU fleet operations</span></a></h3>
+            <p class="d">One rented GPU node that rebuilds itself from Git and pages on-call when the hardware fails. I also found a standard alert rule that misses a node’s first GPU fault, and fixed it.</p>
           </div>
-        </div>
-        <!-- /Page changer wrapper -->
-      </div>
-      <!-- /Main Content -->
+          <span class="g">AI infrastructure</span>
+          <span class="m">&lt;&nbsp;1&nbsp;min<small>GPU fault to on-call</small></span>
+        </li>
+        <li class="row">
+          <span class="n">03</span>
+          <div class="body">
+            <h3 class="t"><a class="row-link" href="https://yassineteimi.github.io/api-ai-mcp-governance/"><span class="tt">API, AI and MCP governance</span></a></h3>
+            <p class="d">Three enforcement points for API, LLM and agent traffic. The benchmark method is vendor-neutral, so you can rerun it on your own gateway.</p>
+          </div>
+          <span class="g">Applied AI</span>
+          <span class="m link">benchmark<svg class="arr" aria-hidden="true" viewBox="0 0 12 12" width="11" height="11"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+        </li>
+        <li class="row">
+          <span class="n">04</span>
+          <div class="body">
+            <h3 class="t"><a class="row-link" href="https://yassineteimi.github.io/mcp-ecommerce-agent/"><span class="tt">MCP for e-commerce</span></a></h3>
+            <p class="d">AI agents that read live orders, stock and returns through MCP servers, starting with an internal supply-chain assistant before anything faces customers.</p>
+          </div>
+          <span class="g">Applied AI</span>
+          <span class="m link">write-up<svg class="arr" aria-hidden="true" viewBox="0 0 12 12" width="11" height="11"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+        </li>
+        <li class="row">
+          <span class="n">05</span>
+          <div class="body">
+            <h3 class="t"><a class="row-link" href="https://yteimi1.gitlab.io/gitlab-devsecops-tier-poc/"><span class="tt">GitLab DevSecOps on the Free tier</span></a></h3>
+            <p class="d">On Free, the built-in scanners report green while they find critical issues. I measured every tier claim on a running pipeline and added the gate that actually stops a deploy.</p>
+          </div>
+          <span class="g">AI for SDLC</span>
+          <span class="m link">findings<svg class="arr" aria-hidden="true" viewBox="0 0 12 12" width="11" height="11"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+        </li>
+        <li class="row">
+          <span class="n">06</span>
+          <div class="body">
+            <h3 class="t"><a class="row-link" href="https://yassineteimi.github.io/istio-service-mesh/"><span class="tt">Istio on OpenShift, from a bank</span></a></h3>
+            <p class="d">The public guide from putting a bank’s AI governance product behind Istio: TLS and OAuth at the edge, mTLS inside the mesh, client details removed.</p>
+          </div>
+          <span class="g">Foundation</span>
+          <span class="m link">guide<svg class="arr" aria-hidden="true" viewBox="0 0 12 12" width="11" height="11"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+        </li>
+      </ol>
     </div>
+  </section>
 
-    <script src="js/jquery-2.1.3.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/imagesloaded.pkgd.min.js"></script>
-    <script src="js/jquery.malihu.PageScroll2id.min.js"></script>
-    <script src="js/validator.js"></script>
-    <script src="js/jquery.shuffle.min.js"></script>
-    <script src="js/masonry.pkgd.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src='https://www.google.com/recaptcha/api.js'></script>
-    <!--<script src="https://maps.googleapis.com/maps/api/js?key=YOUR-API-KEY"></script>-->
-    <script src="https://maps.googleapis.com/maps/api/js"></script>
-    <script src="js/jquery.googlemap.js"></script>
-    <script src="js/main.js"></script>
-    <script>
-      function toPDF () {
-        html2pdf()
-          // (C1) SET OPTIONS
-          .set({
-            margin: 1,
-            filename: "CV.pdf",
-            image: { type: "jpeg", quality: 0.8 },
-            enableLinks : true,
-            jsPDF: { format: "A4", orientation: "landscape" }
-          })
-  
-          // (C2) GET CONTENT FROM SECTION
-          .from(document.getElementById("main"))
-  
-          // (C3) SAVE TO FILE
-          .save();
-      }
-    </script>
-    <!-- <script>
-      function generatePDF() {
-      const element = document.getElementById("page");
-      // document.getElementById("reportbox").style.display = "block";
-      // document.getElementById("reportbox").style.marginTop = "0px"; 
-      // document.getElementById("pageprint").style.border = "1px solid black";
-      html2pdf().from(element).save('CV-YassineTeimi-SA.pdf'); 
-      }
-      
-      function downloadCode(){
-      var x = document.getElementById("page");
-      generatePDF();
-      setTimeout(function() { window.location=window.location;},3000);}
-    </script> -->
-  </body>
-  </html>
+  <section class="section" id="clients" aria-labelledby="clients-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="clients-title">Client work</h2>
+        <p class="lede">The PoCs above are mine. This is what I did for clients, in their environments.</p>
+      </div>
+
+      <ul class="clients">
+        <li>
+          <h3>Istio into production at a French bank</h3>
+          <p>I moved the bank’s AI governance product onto OpenShift and put it behind Istio, with OAuth through Keycloak and mTLS. The work fed an expansion deal on the account.</p>
+          <p class="meta">IBM, 2022</p>
+        </li>
+        <li>
+          <h3>GPU as a service for Crédit Agricole</h3>
+          <p>A shared GPU pool for the data science teams, with fair scheduling and live usage. I designed it, owned the statement of work and ran the pilot on IBM Cloud.</p>
+          <p class="meta">IBM, 2022</p>
+        </li>
+        <li>
+          <h3>An observability PoC, won</h3>
+          <p>A French bank chose the scenarios and I ran the PoC with Instana and OpenTelemetry, across old and new systems. The bank signed in late 2025.</p>
+          <p class="meta">IBM, 2025</p>
+        </li>
+        <li>
+          <h3>Orange’s self-care APIs</h3>
+          <p>API architect on MaLiveBox: OpenAPI specs and WSO2 API Manager, with Capgemini’s developers in three-week sprints, for a rollout planned at 2 million users.</p>
+          <p class="meta">Davidson Consulting, 2020 to 2021</p>
+        </li>
+        <li>
+          <h3>Search on Kubernetes for Schneider Electric</h3>
+          <p>A search engine over Salesforce and internal systems, deployed on Kubernetes with its CI/CD. Data retrieval latency went down 45%.</p>
+          <p class="meta">Davidson Consulting, 2021</p>
+        </li>
+        <li>
+          <h3>Money transfer in 9 countries</h3>
+          <p>Western Union’s web and mobile transfer went live across the Middle East and Africa, with more than 30 engineers and a real-time fraud detection layer.</p>
+          <p class="meta">Western Union, 2018 to 2019</p>
+        </li>
+      </ul>
+      <p class="also"><span class="k">Also</span> Instana PoCs for Homebox, IRCEM and Cypath, with a partner whose engineers I trained. Mainframe CI/CD for Crédit Agricole. Driver apps for G7. Infor M3 across four Castel Wine subsidiaries. Odoo CRMs for UGC and Cercle des Voyages.</p>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div class="head">
+        <h2 id="about-title">About</h2>
+      </div>
+
+      <div class="story">
+        <p>I started in 2013 writing Python for ERP systems, and I’ve been moving down the stack ever since: APIs, then cloud, then Kubernetes, and now GPUs.</p>
+        <p>At IBM I’m the technical lead on 14 enterprise and public sector accounts in France, before and after the sale. I scope the problem with the customer’s architects, build the PoC in their environment (some of those networks are <span class="nowrap">air-gapped</span>), debug it there, and stay until production and handover.</p>
+        <p>Lately I do the same job one layer down, on GPU platforms, and one layer up, with AI agents. I build those PoCs in public. I also prepare and coach students for certifications.</p>
+      </div>
+
+      <div class="cols">
+        <div class="col">
+          <h3>Experience</h3>
+          <ol class="timeline">
+            <li><span class="when">2022 to now</span><span class="what"><b>IBM</b>, Senior Solutions Architect</span></li>
+            <li><span class="when">2019 to 2021</span><span class="what"><b>Davidson Consulting</b>, Solutions Architect, for Orange, G7 and Schneider Electric</span></li>
+            <li><span class="when">2018 to 2019</span><span class="what"><b>Western Union</b>, digital transfer rollout in the Middle East and Africa</span></li>
+            <li><span class="when">2017 to 2018</span><span class="what"><b>Castel Wine International</b>, Infor M3 in four countries</span></li>
+            <li><span class="when">2016 to 2017</span><span class="what"><b>Smile</b>, tech lead on Odoo projects in France and Belgium</span></li>
+            <li><span class="when">2013 to 2016</span><span class="what">Python and Odoo developer, then ERP consultant</span></li>
+          </ol>
+          <p class="edu">Master’s, ESITH, 2013. BSc, Applied Mathematics and Advanced Computer Programming, Université Hassan II. French and Arabic native, English fluent.</p>
+        </div>
+
+        <div class="col">
+          <h3>Tools by lane</h3>
+          <dl class="tools">
+            <dt>AI infrastructure</dt>
+            <dd>Kubernetes, OpenShift, NVIDIA GPU Operator, DCGM, Prometheus, Grafana, Terraform, Argo CD</dd>
+            <dt>Applied AI</dt>
+            <dd>MCP, OAuth 2.1, Keycloak, Istio, Instana, OpenTelemetry, WSO2 API Manager</dd>
+            <dt>AI for SDLC</dt>
+            <dd>GitLab CI, GitHub Actions, HashiCorp Vault, Trivy, Claude Code, Python, Bash</dd>
+          </dl>
+
+          <h3>Certifications</h3>
+          <ul class="certs">
+            <li>Certified Kubernetes Administrator (CKA)</li>
+            <li>Certified Kubernetes Security Specialist (CKS)</li>
+            <li>Red Hat Certified OpenShift Administrator</li>
+            <li>Red Hat Certified Specialist in Containers and Kubernetes</li>
+            <li>AWS Certified Solutions Architect, Associate</li>
+            <li>HashiCorp Terraform Associate</li>
+            <li>HashiCorp Vault Associate</li>
+            <li class="wip">NVIDIA-Certified Associate: AI Infrastructure and Operations (NCA-AIIO) <span class="tag">in progress, exam 28&nbsp;Nov</span></li>
+            <li class="wip">Claude Certified Architect, Foundations <span class="tag">in progress, exam Dec</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="end" id="contact">
+  <div class="wrap end-in">
+    <h2 class="end-title">Building something with <em>GPUs or agents?</em></h2>
+    <div class="cta">
+      <button type="button" class="copy" data-email="yteimi@gmail.com" aria-describedby="email">Copy email</button>
+      <a id="email" class="email" href="mailto:yteimi@gmail.com" translate="no">yteimi@gmail.com</a>
+      <a href="https://www.linkedin.com/in/yassine-teimi/">LinkedIn</a>
+      <a href="https://github.com/yassineteimi">GitHub</a>
+      <span class="sr-only" role="status" aria-live="polite" id="copy-status"></span>
+    </div>
+  </div>
+  <div class="wrap colophon">
+    <p>Paris. Static HTML, no tracking. Set in Instrument Serif, Geist and Geist Mono.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
